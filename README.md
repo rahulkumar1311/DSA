@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rahulkumar1311/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1254-number-of-closed-islands](https://github.com/rahulkumar1311/DSA/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahulkumar1311/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rahulkumar1311/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rahulkumar1311/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rahulkumar1311/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/rahulkumar1311/DSA/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rahulkumar1311/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -180,9 +182,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rahulkumar1311/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rahulkumar1311/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
