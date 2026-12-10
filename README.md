@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/rahulkumar1311/DSA/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahulkumar1311/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/rahulkumar1311/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rahulkumar1311/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rahulkumar1311/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rahulkumar1311/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rahulkumar1311/DSA/tree/master/0169-majority-element) |
+| [2295-replace-elements-in-an-array](https://github.com/rahulkumar1311/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/rahulkumar1311/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/rahulkumar1311/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/rahulkumar1311/DSA/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rahulkumar1311/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/rahulkumar1311/DSA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
