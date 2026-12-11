@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rahulkumar1311/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/rahulkumar1311/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rahulkumar1311/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/rahulkumar1311/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/rahulkumar1311/DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/rahulkumar1311/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/rahulkumar1311/DSA/tree/master/0189-rotate-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/rahulkumar1311/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
