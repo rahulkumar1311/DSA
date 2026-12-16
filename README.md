@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/rahulkumar1311/DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rahulkumar1311/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahulkumar1311/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rahulkumar1311/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/rahulkumar1311/DSA/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/rahulkumar1311/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rahulkumar1311/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rahulkumar1311/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rahulkumar1311/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3665-twisted-mirror-path-count](https://github.com/rahulkumar1311/DSA/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rahulkumar1311/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Tree
 |  |
 | ------- |
